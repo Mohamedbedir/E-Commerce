@@ -1,0 +1,64 @@
+﻿@model IEnumerable<UserViewModel>
+
+@{
+    ViewData["Title"] = "Index";
+}
+
+<div class="row justify-content-center align-content-center mt-3">
+    <form class="row form-group col-8 offset-1">
+        <div class="col-8">
+            <input type="text" style="background-color :aliceblue" class="form-control " name="email" placeholder="Search by Email ..." />
+        </div>
+        <div class="col-4">
+            <input type="submit" class="btn btn-primary" value="Search" />
+        </div>
+    </form>
+
+</div>
+
+
+<h1>All Users</h1>
+
+@if (Model.Count() > 0)
+{
+    <table class="table table-striped table-hover">
+        <thead>
+            <tr>
+                <th>@Html.DisplayNameFor(u=>u.DisplayName)</th>
+                <th>@Html.DisplayNameFor(u=>u.Email)</th>
+                <th>@Html.DisplayNameFor(u=>u.UserName)</th>
+                <th>@Html.DisplayNameFor(u=>u.PhoneNumber)</th>
+                <th>@Html.DisplayNameFor(u=>u.Gender)</th>
+                <th>Roles</th>
+                <th>Actions</th>
+            </tr>
+        </thead>
+        <tbody>
+            @foreach(var user in Model)
+            {
+                <tr>
+                    <td>@user.DisplayName</td>
+                    <td>@user.Email</td>
+                    <td>@user.UserName</td>       
+                    <td>@user.PhoneNumber</td>
+                    <td>@user.Gender</td>
+                    <td>@string.Join(" . ",user.Roles.ToList())</td>
+                    <td>
+                        <a class="btn btn-outline-success" asp-action="Edit" asp-route-id="@user.Id">Edit</a>
+                    </td>
+                </tr>
+            }
+        </tbody>
+    </table>
+    
+}
+else
+{
+    <div class="alert-warning mt-3 p-3">
+        <h2>There is No Users Exist :(</h2>
+    </div>
+}
+
+@section Scripts{
+    <partial name="_ValidationScriptsPartial" />
+}

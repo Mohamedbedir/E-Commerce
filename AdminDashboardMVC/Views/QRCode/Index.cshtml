@@ -1,0 +1,43 @@
+﻿@model GenerateQrCodeViewModel
+@{
+    ViewData["Title"] = "QRCode Generator";
+    string QRCodeImageUrl = Model != null ? Model.QRCodeImageUrl : "";
+}
+
+
+<div class="container py-5">
+    <div class="row justify-content-center">
+        <div class="col-lg-6">
+            <div class="card shadow-sm p-4">
+                <h2 class="text-center mb-3">Generate Your QR Code</h2>
+
+                <form asp-action="Index" method="post">
+                    <textarea name="text" class="form-control mb-3" rows="5" placeholder="Enter Text That You Need To Covert To RQCode...">
+                    </textarea>
+                    <button type="submit" class="btn btn-primary">Generate QRCode</button>
+                </form>
+                @if (!string.IsNullOrEmpty(QRCodeImageUrl))
+                {
+                    <div class="text-center mt-4">
+                        <div class="card p-3 shadow-sm">
+                            <img src="@QRCodeImageUrl" class="img-fluid rounded mx-auto d-block" style="max-width:300px;" />
+                            <a href="@QRCodeImageUrl" class="btn btn-outline-success mt-3 w-100" download="QRCode.png">Download QRCode</a>
+                        </div>               
+                    </div>
+                }
+                else
+                {
+                    <div class="text-center mt-4">
+                        <p class="alert alert-warning">&#9888; Please Enter text and click "Generate QrCode" to create your QrCode.</p>
+                    </div>
+                }
+
+            </div>
+        </div>
+    </div>
+</div>
+
+
+
+
+

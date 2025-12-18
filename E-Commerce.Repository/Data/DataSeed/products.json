@@ -1,0 +1,146 @@
+[
+  {
+    "Name": "Double Caramel ",
+    "Description": "Lorem ipsum dolor sit amet, consectetuer adipiscing elit.",
+    "Price": 200,
+    "PictureURL": "images/products/sb-ang1.png",
+    "ProductCategoryId": 1,
+    "ProductBrandId": 1
+  },
+  {
+    "Name": "White Chocolate",
+    "Description": "Nunc viverra imperdiet enim. Fusce est. Vivamus a tellus.",
+    "Price": 150,
+    "PictureURL": "images/products/sb-ang2.png",
+    "ProductCategoryId": 1,
+    "ProductBrandId": 1
+  },
+  {
+    "Name": "Iced Cafe Latte",
+    "Description": "Suspendisse dui purus, scelerisque .",
+    "Price": 180,
+    "PictureURL": "images/products/sb-core1.png",
+    "ProductCategoryId": 2,
+    "ProductBrandId": 1
+  },
+  {
+    "Name": "White Chocolate Mocha",
+    "Description": "Pellentesque habitant morbi tristique senectus et netus orci.",
+    "Price": 300,
+    "PictureURL": "images/products/sb-core2.png",
+    "ProductCategoryId": 3,
+    "ProductBrandId": 2
+  },
+  {
+    "Name": "Iced Caramel Machiato",
+    "Description": "Lorem ipsum dolor sit amet, consectetuer adipiscing elit.",
+    "Price": 250,
+    "PictureURL": "images/products/sb-react1.png",
+    "ProductCategoryId": 4,
+    "ProductBrandId": 1
+  },
+  {
+    "Name": "Hot Caramel Macchiato",
+    "Description": "Aenean nec lorem. In porttitor. Donec laoreet nonummy augue.",
+    "Price": 120,
+    "PictureURL": "images/products/sb-ts1.png",
+    "ProductCategoryId": 4,
+    "ProductBrandId": 5
+  },
+  {
+    "Name": "Iced Matcha Latte",
+    "Description": "Fusce posuere, magna sed pulvinar ultricies.",
+    "Price": 10,
+    "PictureURL": "images/products/hat-core1.png",
+    "ProductCategoryId": 5,
+    "ProductBrandId": 2
+  },
+  {
+    "Name": "Honey Cake",
+    "Description": "Suspendisse dui purus, scelerisque at,  Ut nonummy.",
+    "Price": 8,
+    "PictureURL": "images/products/hat-react1.png",
+    "ProductCategoryId": 6,
+    "ProductBrandId": 1
+  },
+  {
+    "Name": "Blueberry Cheesecake",
+    "Description": "Fusce posuere, magna sed pulvinar ultricies",
+    "Price": 15,
+    "PictureURL": "images/products/hat-react2.png",
+    "ProductCategoryId": 6,
+    "ProductBrandId": 1
+  },
+  {
+    "Name": "Glazed Donuts",
+    "Description": "Nunc viverra imperdiet enim. Fusce est. Vivamus a tellus.",
+    "Price": 18,
+    "PictureURL": "images/products/glove-code1.png",
+    "ProductCategoryId": 7,
+    "ProductBrandId": 3
+  },
+  {
+    "Name": "Greek Salad",
+    "Description": "Pellentesque habitant morbi tristique senectus et orci.",
+    "Price": 15,
+    "PictureURL": "images/products/glove-code2.png",
+    "ProductCategoryId": 7,
+    "ProductBrandId": 1
+  },
+  {
+    "Name": "Iced Black Tea ",
+    "Description": "Lorem ipsum dolor sit amet, consectetuer adipiscing elit.",
+    "Price": 16,
+    "PictureURL": "images/products/glove-react1.png",
+    "ProductCategoryId": 4,
+    "ProductBrandId": 4
+  },
+  {
+    "Name": "Iced London ",
+    "Description": "Pellentesque habitant morbi tristique senectus ei.",
+    "Price": 14,
+    "PictureURL": "images/products/glove-react2.png",
+    "ProductCategoryId": 4,
+    "ProductBrandId": 4
+  },
+  {
+    "Name": "Turkey Bacon, Cheddar & ",
+    "Description": "Suspendisse dui purus, scelerisque at, vulputate ",
+    "Price": 250,
+    "PictureURL": "images/products/boot-redis1.png",
+    "ProductCategoryId": 3,
+    "ProductBrandId": 6
+  },
+  {
+    "Name": "Core Red Boots",
+    "Description": "Lorem ipsum dolor sit amet, consectetuerna.",
+    "Price": 189.99,
+    "PictureURL": "images/products/boot-core2.png",
+    "ProductCategoryId": 3,
+    "ProductBrandId": 2
+  },
+  {
+    "Name": "Double-Smoked Bacon",
+    "Description": "Pellentesque habitant morbi tristique senectus ",
+    "Price": 199.99,
+    "PictureURL": "images/products/boot-core1.png",
+    "ProductCategoryId": 3,
+    "ProductBrandId": 2
+  },
+  {
+    "Name": "Iced Chai Tea Latte ",
+    "Description": "Aenean nec lorem. In porttitor. Donec laoreet nonummy augue.",
+    "Price": 150,
+    "PictureURL": "images/products/boot-ang2.png",
+    "ProductCategoryId": 3,
+    "ProductBrandId": 1
+  },
+  {
+    "Name": "Dragon Drink® Starbucks",
+    "Description": "Suspendisse dui purus, scelerisque at.",
+    "Price": 180,
+    "PictureURL": "images/products/boot-ang1.png",
+    "ProductCategoryId": 3,
+    "ProductBrandId": 1
+  }
+]

@@ -1,0 +1,92 @@
+﻿@model IReadOnlyList<ProductViewModel>
+@{
+	ViewData["Title"] = "Index";
+}
+
+<div class="row justify-content-center align-content-center mt-3">
+	<form class="row form-group col-8 offset-1">
+		<div class="col-8">
+			<input type="text" style="background-color :aliceblue" class="form-control " id="searchInput" name="searchInput" placeholder="Search by Name ..." />
+		</div>
+		<div class="col-4">
+			<input type="submit" class="btn btn-primary" value="Search" />
+		</div>
+	</form>
+
+</div>
+
+<h1>All Products</h1>
+<a asp-action="Create" class="btn btn-outline-primary m-2">Add New Product</a>
+@if (Model.Count() > 0)
+{
+	<div class="container">
+		<table class="table table-hover table-striped table-bordered dt-responsive nowrap">
+			<thead class="bg-dark text-white text-center">
+				<tr>
+					@* <th>Id</th> *@
+					<th>Picture</th>
+					<th>Name</th>
+					<th>Description</th>
+					<th>Price</th>
+					<th>Brand</th>
+					<th>Type</th>
+					<th>Actions</th>
+				</tr>
+			</thead>
+			<tbody>
+				@foreach (var Product in Model)
+				{
+					<tr>
+						@* <td>@Product.Id</td> *@
+						<td>
+							<img style="width:100px; height:100px;" src="~/@Product.PictureUrl" alt="@Product.Name" />
+						</td>
+						<td>@Product.Name</td>
+						<td>@Product.Description</td>
+						<td>@Product.Price</td>
+						<td>@Product.ProductBrand</td>
+						<td>@Product.ProductCategory</td>
+						<td>
+							<div class=" d-flex align-content-lg-center">
+								<a class="btn mb-2 text-warning" asp-action="Edit" asp-route-id="@Product.Id"><i class="fas fa-pen"></i> </a>
+								<a class="btn text-danger" asp-action="Delete" asp-route-id="@Product.Id"><i class="fas fa-trash"></i></a>
+							</div>
+						</td>
+					</tr>
+				}
+			</tbody>
+		</table>
+	</div>
+
+}
+else
+{
+	<div class="mt-3 p-3 alert-warning">
+		<h2>There is no Products!</h2>
+	</div>
+}
+@section Scripts
+	{
+	<partial name="_ValidationScriptsPartial" />
+}
+
+<script>
+	const searchBar = $('#searchInput');
+	const table = $('table');
+
+	searchBar.on("keyup", function (event) {
+		var searchValue = searchBar.val();
+
+		$.ajax({
+			url: '/Product/Search',
+			type:'Get',
+			data: {searchInput = searchValue},
+			success: function (result) {
+				table.html(result)
+			},
+			error: function (xhr,status,error) {
+				console.log(error)
+			}
+		})
+	})
+</script>

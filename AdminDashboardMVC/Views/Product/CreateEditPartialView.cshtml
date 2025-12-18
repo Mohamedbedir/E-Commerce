@@ -1,0 +1,45 @@
+﻿@using E_Commerce.Core.Entities.Product;
+@model ProductViewModel
+
+@inject IUnitOfWork unitOfWork
+@{
+    var Brands = new SelectList(unitOfWork.Repository<ProductBrand>().GetAll().Result,"Id","Name");
+    var Types = new SelectList(unitOfWork.Repository<ProductCategory>().GetAll().Result, "Id", "Name");
+}
+<div class="form-group">
+    <label asp-for="Image" class="col-form-label "></label>
+    <input asp-for="Image" class="form-control" />
+   @*  <input asp-for="PictureUrl" class="form-control" /> *@
+    <span asp-validation-for="PictureUrl" class="text-danger"></span>
+</div>
+
+
+<div class="form-group">
+    <label asp-for="Name" class="col-form-label"></label>
+    <input asp-for="Name" class="form-control" />
+    <span asp-validation-for="Name" class="text-danger"></span>
+</div>
+<div class="form-group">
+    <label asp-for="Description" class="col-form-label"></label>
+    <input asp-for="Description" class="form-control" />
+    <span asp-validation-for="Description" class="text-danger"></span>
+</div>
+<div class="form-group">
+    <label asp-for="Price" class="col-form-label"></label>
+    <input asp-for="Price" class="form-control" type="number" />
+    <span asp-validation-for="Price" class="text-danger"></span>
+</div>
+<div class="form-group">
+    <label asp-for="ProductBrand" class="col-form-label"></label>
+    <select class="form-control" asp-for="ProductBrandId" asp-items="Brands">
+        <option value="@null">-- Select Brand --</option>
+    </select>
+    <span asp-validation-for="ProductBrand" class="text-danger"></span>
+</div>
+<div class="form-group">
+    <label asp-for="ProductCategory" class="col-form-label"></label>
+    <select class="form-control" asp-for="ProductCategoryId" asp-items="Types">
+        <option value="@null">-- Select Type --</option>
+    </select>
+    <span asp-validation-for="ProductCategory" class="text-danger"></span>
+</div>

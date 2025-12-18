@@ -1,0 +1,38 @@
+﻿@model IReadOnlyList<ProductViewModel>
+
+<table class="table table-hover table-striped table-bordered dt-responsive nowrap">
+	<thead class="bg-dark text-white text-center">
+		<tr>
+			@* <th>Id</th> *@
+			<th>Picture</th>
+			<th>Name</th>
+			<th>Description</th>
+			<th>Price</th>
+			<th>Brand</th>
+			<th>Type</th>
+			<th>Actions</th>
+		</tr>
+	</thead>
+	<tbody>
+		@foreach (var Product in Model)
+		{
+			<tr>
+				@* <td>@Product.Id</td> *@
+				<td>
+					<img style="width:100px; height:100px;" src="~/@Product.PictureUrl" alt="@Product.Name" />
+				</td>
+				<td>@Product.Name</td>
+				<td>@Product.Description</td>
+				<td>@Product.Price</td>
+				<td>@Product.ProductBrand</td>
+				<td>@Product.ProductCategory</td>
+				<td>
+					<div class=" d-flex align-content-lg-center">
+						<a class="btn mb-2 text-warning" asp-action="Edit" asp-route-id="@Product.Id"><i class="fas fa-pen"></i> </a>
+						<a class="btn text-danger" asp-action="Delete" asp-route-id="@Product.Id"><i class="fas fa-trash"></i></a>
+					</div>
+				</td>
+			</tr>
+		}
+	</tbody>
+</table>
